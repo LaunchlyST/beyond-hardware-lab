@@ -1,0 +1,15 @@
+# Local installation data — never publish an extracted PC's files.
+profile.json
+*.lnk
+beyond-text-ai.json
+beyond-virtual-disk.json
+beyond-hardware-model.json
+
+Beyond-Hardware-Test-Report.json
+
+pc-profile.json
+hardware-report.json
+
+dist/hardware-report.js
+dist/hardware-report.js.*.tmp
+dist/hardware-report.js.*.bak
